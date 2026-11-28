@@ -1,7 +1,7 @@
 > [!NOTE]
 > - 本清單為 [trungdq88/Awesome-Black-Friday-Cyber-Monday](https://github.com/trungdq88/Awesome-Black-Friday-Cyber-Monday) 的中文翻譯，僅供輔助閱讀。
 > - 翻譯由 Claude Sonnet 5.5（`claude-sonnet-5-5`）自動產生，建議搭配原版查看，如有歧異以原版為準。
-> - 中文版最後更新：2026-11-28 11:47（UTC+8）
+> - 中文版最後更新：2026-11-28 20:48（UTC+8）
 
 <!-- translation-body -->
 
@@ -184,6 +184,8 @@
 | ☁️ | [Staxa](https://staxa.dev/#pricing) | 為 SaaS 提供託管服務，每位客戶都有獨立的堆疊：每個租戶在獨立的 Kubernetes 命名空間中擁有自己的應用程式、資料庫、子網域和 SSL，可從儀表板或透過一次 API 呼叫完成佈建。免費方案包含 2 個租戶。 | Starter（~~$49~~ **$24.50**/月）或 Growth（~~$199~~ **$99.50**/月）前 3 個月享 **50% OFF**，折扣碼 **STAXABF50**。月繳、新訂閱、前 100 位客戶。11/27 – 11/30, 2026 |
 | 📡 | [12happy](https://www.12hpy.com/pricing?utm_source=trungdq88&utm_medium=deal-list&utm_campaign=black-friday-2026&utm_content=bf40#bf40) | 正常運作時間監控與狀態頁面：網站、關鍵字、ping、TCP、心跳（cron）和 DNS 檢查，每次失敗都會先從第二個地點確認後才通知任何人。透過電子郵件、Slack、Telegram、SMS 和 webhook 發送警示；狀態頁面可使用您自己的網域；提供 iPhone 和 Android 應用程式。提供免費方案。 | Pro 年繳首年享 **40% OFF**，折扣碼 **BF40**：首年 ~~$144~~ **$86.40**（$7.20/月）。至 12/1, 2026（23:59 UTC） |
 | 🤖 | [OpenComputer](https://opencomputer.dev/blog/black-friday-2026/) | 開源（Apache-2.0）雲端程式開發代理，是 Devin 和 Codex cloud 的替代方案。在 Slack 中提及 @Computer 並交付任務；它會在自己的雲端電腦中運作並開啟 PR。可免費自行託管，或使用託管方案。 | **50% OFF + 2 倍分鐘數**，無需折扣碼：Pro $20 → $10/月，含 4,000 工作分鐘（原為 2,000）；Max $200 → $100/月，含 50,000（原為 25,000）。前 50 個工作區可維持 12 個月，之後為 3 個月。新訂閱，至 2026 年 11/30 太平洋時間晚上 11:59 |
+| 🌐 | [MatchDNS](https://www.matchdns.com/promo/2026-blackfriday) | 智慧型權威 DNS 平台，支援 GeoIP 與 ISP 路由（93–541 條預設線路）、一鍵啟用 DNSSEC、自動續期的託管萬用字元 SSL、Attack Shield、24/7 運作時間與 DNS 劫持警示，以及 OpenAPI。提供免費方案。 | 年繳方案使用折扣碼 **BF2026** 享 **50% OFF recurring**：Pro ~~$19.90~~ **$9.95**/年（每月 50M 次查詢），Enterprise ~~$89.90~~ **$44.95**/年（每月 120M 次查詢）。11/27 – 12/1, 2026（08:00 UTC） |
+| 🐰 | [ScrapingRabbit](https://scrapingrabbit.com/pricing) | 適用於 YouTube、TikTok、Instagram、X、Amazon、Google 與 SEO 資料的網路資料 API，註冊即贈 100 點免費點數，無需信用卡。只有在呼叫回傳資料時才會扣除點數。這是我做的。 | 使用折扣碼 **BLACKFRIDAY40** 享 **40% OFF the first payment**（結帳時自動套用），月繳或年繳皆適用：Starter 首月 ~~$19~~ **$11.40**，或首年 ~~$190~~ **$114**（每月 10,000 點），Pro ~~$49~~ **$29.40** 或 ~~$490~~ **$294**，Scale ~~$99~~ **$59.40** 或 ~~$990~~ **$594**。限新訂閱，至 12/1, 2026（23:59 UTC） |
 
 
 ⬆️ | [回到頂端](#目錄)
@@ -315,6 +317,10 @@
 | 📸 | [Shotspa](https://www.anuragsoni.com/shotspa?ref=bf-trung) | 讓你的 Mac 螢幕截圖在拍下的瞬間就很美：背景、圓角、陰影和真實的 3D 傾斜效果，無需編輯步驟。它甚至會隱藏你的電子郵件、信用卡號和 API 金鑰。在本機執行，不會上傳任何內容。 | **黑色星期五 ~~$24~~ $20**，買斷制，2 台 Mac，免費更新。自動套用，不需折扣碼。7 天免費試用，無需信用卡。**2026 年 11/27 – 11/30**（太平洋時間晚上 11:59 結束） |
 | 🪟 | [SMBAct](https://smblob.com/products/smbact/?promo=BF2026&utm_source=trungdq88-blackfriday) | 適用於 Windows、macOS 與 Linux 的視窗管理員與應用程式切換器：以鍵盤快速鍵配置版面、將視窗拖曳到螢幕邊緣即可貼齊、在多個螢幕間移動視窗、快速的應用程式與視窗切換器，以及供 AI 代理程式使用的本機 MCP 伺服器。一份授權涵蓋三種系統的任意組合。一次性購買，提供 14 天免費試用。 | 所有授權使用折扣碼 **BF2026** 享 **30% OFF**（透過連結自動套用）：1 台電腦 ~~€14.99~~ **€10.49**，3 台電腦 ~~€29.99~~ **€20.99**（價格不含 VAT）。**11/27 – 12/31, 2026** |
 | 📋 | [PastePal](https://indiegoodies.com/pastepal) | 適用於 Mac、iPhone 和 iPad 的剪貼簿管理工具，讓您複製的所有內容都可搜尋、有條理，並透過 iCloud 同步。原生、注重隱私、一次性購買。 | 獨立 Mac 版本終身授權 **50% OFF**（$14.99 → $7.49），折扣碼 **INDIEGOODIESBF26**，11/19 – 11/30, 2026 |
+| ⛵ | [Fleet: The Multiview Browser](https://apps.apple.com/app/id1183559550) | 在同一個視窗中並排顯示多個網頁，每個網頁各自重新整理：儀表板、聊天、串流、文件。Mac App Store 上的原生 macOS 應用程式，一次性購買。 | 在 Mac App Store 享 **55% OFF**（~~$8.99~~ **$3.99**），自動套用，無需折扣碼。**11/27 – 12/1, 2026** |
+| 🖱️ | [Mouse Hider](https://apps.apple.com/app/id894419721) | 滑鼠指標在停頓後、移到螢幕邊緣或使用快速鍵時隱藏，閱讀、簡報或觀看時畫面更乾淨。Mac App Store 上的原生 macOS 應用程式，一次性購買。 | 在 Mac App Store 享 **50% OFF**（~~$0.99~~ **$0.49**），自動套用，無需折扣碼。**11/27 – 12/1, 2026** |
+| 🐢 | [TurtleBar](https://www.turtlebar.app/?ref=p-tb-bf-awesome) | Mac 選單列應用程式，顯示剩餘的電池時間（3h 42m，而非 54%），告訴你 MacBook 能否撐到你設定的時間，並在電量耗盡前自動開啟低耗電模式。macOS 13+。 | **40% OFF**，一次性購買：~~$4.99~~ **$2.99**。結帳時自動套用，無需折扣碼。**11/27 – 12/6, 2026** |
+| 🎬 | [Screen Charm](https://screencharm.com) | Mac 螢幕錄影工具，具備點擊自動縮放、平滑游標、自動字幕、直式匯出與 4K 匯出。一次性購買，終身授權。 | 使用折扣碼 **BLACKFRIDAY2026**，一次性終身授權享 **38% OFF**：~~$79~~ **$49**。至 11/30, 2026 |
 
 ⬆️ | [回到頂端](#目錄)
 
@@ -448,6 +454,7 @@
 | 📝 | [Fridge: Lock Screen Notes](https://apps.apple.com/app/id6794317782?pt=128535281&ct=bf26-awesome-bfcm) | 放在 iPhone 鎖定畫面上的購物清單或待辦筆記：無需解鎖即可勾選項目，並可與家人分享清單。無需帳號，無廣告。 | Fridge Plus 終身版（一次性購買）享 **40% OFF**：~~$4.99~~ **$2.99** USD，至 2026 年 12 月 1 日止。為美國 App Store 價格；各地區價格不同。無需折扣碼。 |
 | 📺 | [ScreenCommand](https://screencommand.app/?utm_source=awesome-black-friday) | iPad 與 iPhone 應用程式，可將完整的網頁瀏覽器呈現在電視或螢幕上，並以 iPad 或 iPhone 作為觸控板與鍵盤。可透過 USB-C 影片轉接器連接，或以 AirPlay 連接 Apple TV。一次性購買，無需訂閱。 | **25% OFF**：App Store 上 ~~$4.99~~ **$3.69 USD**，無需折扣碼，**2026 年 11 月 27 – 30 日**。各地區價格不同。 |
 | 🎙️ | [Spiik](https://spiik.io/promos/BLACKFRIDAY26) | 適用於 iPhone、iPad 與 Mac 的 AI 錄音應用程式：可錄製並轉錄 100+ 種語言的會議與講座，標示說話者，並將錄音轉換為 AI 筆記、摘要、測驗與字卡。 | 使用折扣碼 **BLACKFRIDAY26**，**Pro 年繳首年享 35% OFF**，**2026 年 11 月 27 日 – 12 月 1 日**。美國價格：**$59.99 → $38.99 USD**；各地區價格不同。連結會開啟 App Store 並自動填入折扣碼。 |
+| 🗜️ | [Squish](https://yetanotherengineer.com/apps/squish/?ref=Awesome-Black-Friday-Cyber-Monday) | 在 iPhone 與 iPad 上將 PDF、掃描檔和照片壓縮到上傳表單要求的確切大小（2 MB、500 KB 或你輸入的任何數字），並保持清晰可讀。所有處理都在裝置上進行：無需帳號、不上傳、不追蹤。提供 7 天免費試用。 | **Squish Pro 40% OFF**（一次性購買，無訂閱），**11/26 – 12/3, 2026**。美國定價：**$4.99 → $2.99 USD**；Squish Pro Family **$8.99 → $4.99 USD**；各地區價格不同。無需折扣碼，App Store 價格會自動降低。 |
 
 
 ⬆️ | [回到頂端](#目錄)
@@ -483,6 +490,7 @@
 | 🔔 | [DueHush](https://duehush.useglowlink.com/?utm_source=github&utm_medium=listing&utm_campaign=bf2026) | 訂閱與免費試用提醒——不再錯過續約，無需綁定銀行。 | 使用折扣碼 `DUEHUSH-BF25` 享 **25% off**，至 11/30 止（原價 $29）。無需訂閱。 |
 | 🧩 | [Widgets for Notion](https://widgetsfornotion.com/premium?ref=gh-bfcm) | 100+ 個可嵌入 Notion 頁面的免費小工具：時鐘、倒數計時、日曆，以及習慣、心情與目標追蹤器。進階小工具可加入您即時的 Google 或 Outlook 日曆、含工作時間的專屬世界時鐘，以及照片願景板。 | 使用折扣碼 **BLACKFRIDAY**，終身版享 **50% OFF**：~~$19~~ **$9.50** 一次性購買，包含日後新增的所有進階小工具。至 11/30, 2026 止。 |
 | 🕒 | [Timesheet](https://timesheet.io/en/pricing) | 適用於 iPhone、iPad、Android 和網頁的自由工作者與團隊時間追蹤工具，具備離線計時器、發票、報表、團隊與人資工具，以及供 AI 助理使用的 MCP 伺服器。 | 網頁、App Store 和 Google Play 上所有年度方案的**首年 50% OFF**，無需折扣碼，僅限新客戶：Plus（$59.99 → $29.99）、Pro（每位使用者 $99.99 → $49.99）、Business（每位使用者 $179.99 → $89.99）。為美國價格，各地價格不同。11/23 – 11/30, 2026。 |
+| 🎥 | [ScreenCursor](https://screencursor.com/?ref=Awesome-Black-Friday-Cyber-Monday) | Chrome 擴充功能螢幕錄影工具，錄製時會對每次點擊、拖曳和按鍵自動放大，讓示範和教學看起來像剪輯過，卻不必剪輯。不會上傳任何內容。 | 使用折扣碼 `Black`，終身授權享 **70% OFF**：$49 → **$14.70** 一次性付費。至 11/30, 2026 |
 ⬆️ | [回到頂端](#目錄)
 
 
@@ -573,6 +581,8 @@
 | 🍿 | [ClipCreator.ai](https://clipcreator.ai/?ref=tonybf) | 在幾分鐘內，而非幾天，製作出精美的無臉影片！以 AI 驅動的精美影片製作，更快成長您的 TikTok、YouTube 或 Instagram。無需任何技能——設定後即可放著不管！其餘交給我們。  | 使用折扣碼 **BF2026**，首月享 40% OFF |
 | 🎬 | [KwaFlux](https://kwaflux.com/pricing?utm_source=github&utm_medium=referral&utm_campaign=github-trungdq88-bf2026) | 適用於 Windows 與 Mac（Apple 晶片）的本機 AI 影片、照片與音訊強化工具：放大、修復、插幀，另有轉檔器、壓縮器與檔案修復。AI 在您自己的 GPU 上執行。 | **最高 35% OFF**：永久授權 $129.99（原價 $199.99），1 年授權首年 $59.99，1 個月授權首月 $19.99。無需折扣碼，結帳時自動套用。11/17 – 11/30, 2026（美國太平洋時間） |
 | 🤖 | [AGNT](https://agnt.gg/pricing?utm_source=trungdq88&utm_medium=github&utm_campaign=bf2026#deal) | 桌面 AI 代理平台：建立可在您自己的電腦或專用雲端執行個體上運作的代理與工作流程。提供適用於 Windows、macOS 和 Linux 的免費應用程式。 | 年繳方案首年 **40% OFF**，折扣碼 **BLACKFRIDAY**（結帳時套用）：Pro ~~$290~~ $174/年，Team ~~$990~~ $594/年。11/18 – 11/30, 2026，太平洋時間晚上 11:59 結束 |
+| 💬 | [ChatbotGen](https://www.chatbotgen.com/pricing?utm_source=awesome-bfcm&utm_medium=github&utm_campaign=bf2026) | 為小型企業打造的 AI 代理，根據你自己的內容在 WhatsApp、Instagram、Messenger、Telegram 和你的網站上回覆客戶、收集潛在客戶，並在需要真人回覆時將對話轉交給你的團隊。 | 任何方案前 3 個月享 **50% OFF**（Starter ~~$29~~ $14.50/月），折扣碼 **BF50** 結帳時自動套用，至 11/30, 2026 |
+| 🛠️ | [Refinar](https://refinar.ai/en/pricing?utm_source=awesome-bfcm&utm_campaign=bf2026) | 用白話描述就能建立或修改網頁應用程式。只需一句話即可開始新的應用程式，內含登入、頁面和資料庫，或連接你在 GitHub 上現有的應用程式。每次修改在發布前都會顯示即時預覽，程式碼會保留在真正的 GitHub 專案中，你可以帶著走。開始時提供免費點數，無需信用卡。 | 月繳方案 **50% OFF for 12 months**，無需折扣碼（結帳時套用）：~~$25~~ **$12.50**/月、~~$50~~ **$25**/月、~~$95~~ **$47.50**/月。限新客戶，至 12/2, 2026 |
 
 
 ⬆️ | [回到頂端](#目錄)
@@ -733,6 +743,7 @@
 | 🎫 | [Ticketdesk AI](https://ticketdesk.ai/?ref=Awesome-Black-Friday-Cyber-Monday) | AI 驅動的客服服務台與客戶支援工單系統。在同一個收件匣中管理電子郵件、聊天和支援工單，並提供 AI 回覆。 | 使用折扣碼 **BF2026** 享 **30% OFF**，至 2026 年 12/1：Basic ~~$29~~ $20.3，Pro ~~$79~~ $55.3，Business ~~$249~~ $174.3 |
 | 🔔 | [Super Monitoring](https://www.supermonitoring.com/) | 針對網站與網頁應用程式的運作時間、速度與正常運作進行監控。 | **50% OFF**，一次性，僅限新客戶。優惠券代碼：**SUPERBLACK26**。優惠期間：2026 年 11/27 至 12/15。 |
 | 📊 | [Chartbrew](https://chartbrew.com) | 連接資料庫和 API，並透過 AI 建立圖表、儀表板和報告。使用 MCP 讓您的 AI 助理探索您的資料。 | 使用折扣碼 **CB6BFCM** 享一年 **20% OFF**，**2026 年 11/2 – 12/1**。年繳（USD）：Starter ~~$490~~ **$392**，Growth ~~$1,290~~ **$1,032**，Professional ~~$3,990~~ **$3,192**（第一年） |
+| 🛡️ | [DarkWebSonar](https://darkwebsonar.io/pricing?utm_source=github&utm_campaign=bfcm26) | 暗網監控與威脅情報：當你的公司、網域或電子郵件出現在資料外洩、竊密日誌或勒索軟體洩露網站時，立即收到警示 | 任何年繳方案使用折扣碼 **CYBERSALE26**，**付 9 個月的價格享 12 個月**（相較月繳免費多 3 個月），至 **12/1, 2026（23:59 UTC）**。年繳（USD）：Starter ~~$490~~ **$441**，Growth ~~$990~~ **$891**，Pro ~~$1,990~~ **$1,791**（首年） |
 
 
 ⬆️ | [回到頂端](#目錄)
@@ -764,6 +775,7 @@
 | 🎬 | [UGC Script](https://ugcscript.app/?utm_source=awesome-bfcm&utm_medium=deal-list&utm_campaign=bf2026) | 貼上任何 TikTok、Instagram Reel、YouTube Short 或抖音連結，即可取得附時間戳記的完整逐字稿、開場鉤子及其成功原因，再取得為你的產品改寫的腳本。專為 UGC 創作者和品牌打造：一次處理 50 個連結、支援 30+ 種語言，並可在 Claude 和 ChatGPT 中使用。免費方案：每天 3 部影片，無需帳號。 | 終身版享 **20% OFF**，無需折扣碼：~~$49~~ **$39** 一次性付款。2026 年 11/26 – 11/30，美東時間晚上 11:59 |
 | 🤖 | [WoopSocial](https://www.woopsocial.com/pricing?utm_source=awesome-bfcm) | 讓 Claude、ChatGPT、Cursor、Grok 或任何 AI 代理替您發佈社群媒體貼文。只需一個 API 和官方 MCP 外掛，即可發佈到 Facebook、Instagram、X、LinkedIn、Pinterest、YouTube、TikTok、Threads 和 Bluesky，30 秒內完成設定。免費方案：2 個帳號，無需信用卡。 | 使用折扣碼 **BFCM2026**，Pro 或 Business 方案 12 個月享 **30% OFF**（Pro ~~$19~~ $13.30/月，Business ~~$49~~ $34.30/月），11/26 – 12/1, 2026 |
 | 📣 | [SyncBooster](https://syncbooster.pl/cennik?utm_source=tonydinh&utm_medium=deal_directory&utm_campaign=bf2026) | 波蘭的社群媒體 AI 助理。上傳照片，寫一句話，就能獲得適用於 Facebook、Instagram、LinkedIn、X、YouTube、TikTok（於支援地區）和 Google 商家檔案的成品貼文，並可從同一處發布。免費開始使用，附 100 個代幣。 | 月繳方案前 3 個月 **40% OFF**，折扣碼 **BLACK40**，11/27 – 11/30, 2026（波蘭時間 23:59 結束）。Start ~~129~~ 77.40 PLN、Business ~~249~~ 149.40 PLN、Business Pro ~~449~~ 269.40 PLN／月，含稅。降價前 30 天內最低價格：103.20、199.20、359.20 PLN。 |
+| 📊 | [BuzzBuff](https://buzzbuff.com/pricing?utm_source=awesome-bfcm&utm_medium=deal-list&utm_campaign=bf2026) | YouTube 頻道分析工具。貼上任何公開頻道，即可根據公開資料取得視覺化報告：哪些影片相較於該頻道自身的中位數表現突出、頻道是成長還是衰退、哪些影片長度有效，以及上傳時間點。每天兩份報告無需註冊；付費方案另提供完整細項分析、競爭對手追蹤和 AI 工具。 | 首次付款使用折扣碼 `CYBER40` 享 **40% OFF**（Pro 年繳 $95 → $57，Max 年繳 $287 → $172.20），11/28 – 12/2, 2026。我是開發者。 |
 
 
 ⬆️ | [回到頂端](#目錄)
@@ -856,6 +868,7 @@
 | 💾 | [KopiaLens](https://kopialens.com/pricing?utm_source=trungdq88&utm_campaign=bf2026) | 免費開源的備份應用程式，支援 Windows、macOS、Linux 與 Docker，建構於 Kopia 引擎之上。大多數備份工具只會告訴您檔案有多大；KopiaLens 則顯示每個資料夾在所有舊快照中的實際成本（一個 150 GB 的磁碟實際上佔用了 500+ GB）。Pro 版接著會清除舊備份中的垃圾，並保留其餘的歷史記錄。 | 使用折扣碼 **BLACKFRIDAY2026**（點擊購買按鈕會自動填入），Pro 版享 **30% OFF**：終身版 ~~$50~~ **$35** 一次性，年繳版 ~~$20~~ **$14**（第一年）。備份應用程式本身免費。**11/27, 2026 – 1/1, 2027** |
 | 🎧 | [aura](https://tryaura.eu/?ref=awesome-bf#pricing) | 原生 Mac 應用程式：以瀏海顯示目前播放內容的動態島、從您的音樂取色的動態桌布，以及即使闔上螢幕也能保持喚醒。提供免費版本；Pro 有 7 天試用。macOS 15+。 | aura Pro 使用折扣碼 **BLACKFRIDAY** 享 **40% OFF**，從定價頁面自動套用：終身版 ~~$18~~ **$10.80**，或第一個月 ~~$2~~ **$1.20**。**2026 年 11/27 – 11/30**。 |
 | 🎚️ | [TONO](https://tonoaudio.app/#pricing) | Mac 的一體式音訊與螢幕控制工具：系統層級等化器、每個應用程式的音量與輸出、3D/8D 音效、錄音、降噪麥克風，以及低於最低值的亮度調整。提供免費版本。Apple 晶片，macOS 15+。 | 年繳方案使用折扣碼 **BF2026** 享 **34% OFF**，從定價頁面自動套用：第一年 ~~€29~~ **€19**，之後為 €29/年。**2026 年 11/27 – 11/30** |
+| 🔐 | [SecretShot](https://secretshot.zorrinapps.com/#black-friday) | iPhone 上的私密照片與影片保險箱，具備計算機偽裝和 PIN 鎖。 | **Pro Lifetime：~~$29.99~~ $14.99 USD**，使用 App Store 兌換碼 **BFCM26**，至 12/1, 2026（太平洋時間），兌換額度用完為止。美國 App Store 定價。 |
 
 ⬆️ | [回到頂端](#目錄)
 
