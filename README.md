@@ -1,7 +1,7 @@
 > [!NOTE]
 > - 本清單為 [trungdq88/Awesome-Black-Friday-Cyber-Monday](https://github.com/trungdq88/Awesome-Black-Friday-Cyber-Monday) 的中文翻譯，僅供輔助閱讀。
 > - 翻譯由 Claude Sonnet 5.5（`claude-sonnet-5-5`）自動產生，建議搭配原版查看，如有歧異以原版為準。
-> - 中文版最後更新：2026-11-29 09:55（UTC+8）
+> - 中文版最後更新：2026-11-29 18:01（UTC+8）
 
 <!-- translation-body -->
 
@@ -398,6 +398,7 @@
 | 🎧 | [Aloud](https://aloudapp.app/black-friday/) | 原生 macOS 應用程式，可朗讀選取的文字、PDF、螢幕截圖與網路文章，採用裝置端 Kokoro 語音，無需訂閱。 | 使用折扣碼 **BF30** 享 **30% OFF**（11/27 – 12/1, 2026）：~~$19~~ $13.30 一次性購買 |
 | 🎙️ | [Hushpad](https://selahsoftware.gumroad.com/l/hushpad/BLACKFRIDAY) | Mac 上的私密 AI 聽寫。按住按鍵說話，乾淨且帶標點的文字就會出現在任何應用程式中，並移除贅詞、整理清單格式。語音辨識與清理完全在您的 Mac 上執行，不會上傳任何內容。 | 一次性授權 **30% OFF**，折扣碼 **BLACKFRIDAY**（透過連結自動套用）：~~$20~~ **$14**。無需訂閱，提供 7 天免費試用。11/27 – 12/1, 2026 |
 | 🧠 | [DoubleMemory](https://doublememory.com) | 適用於 iPhone、iPad 和 Mac 的書籤、稍後閱讀與筆記應用程式：儲存連結、筆記和圖片，透過標籤和搜尋找到它們，並透過 iCloud 同步。 | **40% OFF**，至 **2026 年 12 月 7 日**。美國定價：終身版 ~~$79.99~~ **$47.99 USD**，使用折扣碼 **DM40LIFE**；年訂閱首年 ~~$29.99~~ **$17.99 USD**，使用折扣碼 **DM40**（新訂閱者及已過期的訂閱者）。各地區價格可能不同。 |
+| ✉️ | [Briskmail](https://briskmail.app/?ref=w459&utm_source=bf-lists&utm_medium=link&utm_campaign=bf-lists&utm_content=w459) | 專為 Gmail 和 Google Workspace 打造的原生 Mac 應用程式，建構於 Gmail API 之上，因此標籤、分類和封存的運作方式與 Gmail 中完全相同。郵件保存在 Mac 上，並在本機搜尋。macOS 14+，Apple silicon。 | **26% OFF** 一次性購買：~~$39~~ **$29**，使用折扣碼 `BRISK29`，最多可用於三台 Mac，30 天退款保證。11/27 – 12/1 |
 
 ⬆️ | [回到頂端](#目錄)
 
@@ -589,6 +590,7 @@
 | 🛠️ | [Refinar](https://refinar.ai/en/pricing?utm_source=awesome-bfcm&utm_campaign=bf2026) | 用白話描述就能建立或修改網頁應用程式。只需一句話即可開始新的應用程式，內含登入、頁面和資料庫，或連接你在 GitHub 上現有的應用程式。每次修改在發布前都會顯示即時預覽，程式碼會保留在真正的 GitHub 專案中，你可以帶著走。開始時提供免費點數，無需信用卡。 | 月繳方案 **50% OFF for 12 months**，無需折扣碼（結帳時套用）：~~$25~~ **$12.50**/月、~~$50~~ **$25**/月、~~$95~~ **$47.50**/月。限新客戶，至 12/2, 2026 |
 | 🎤 | [VoiceLeap](https://voiceleap.ai) | 適用於 Mac 的近即時語音對語音翻譯應用程式。通話、影片或節目的內容，稍後就會以您的語言說出來，需要時還可顯示即時字幕。 | 標準年訂閱（~~$29~~ $21.75/年）與標準終身版（~~$49~~ $36.75 一次性）**25% OFF**，使用折扣碼 **HOLIDAY_26**，至 2027/1/3。7 天免費試用，無需信用卡。Apple Silicon，macOS 26.2+。 |
 | 🔌 | [OpenLLM](https://openllm.sh/pricing) | 只需連結一次您的 AI 訂閱、本機模型和 API 金鑰，即可在任何機器上的任何應用程式中使用。支援 macOS、Linux 和網頁。 | OpenLLM Pro 前 2 個月 **50% OFF**，無需折扣碼：~~$30~~ $15/月。適用於新帳號和免費帳號，11/27 – 12/4, 2026（23:59 UTC） |
+| 💬 | [Raymera Chat](https://raymera.com/business-website-chatbot/?utm_source=awesome-bfcm&utm_medium=github&utm_campaign=bf2026) | 為中小企業和網站代理商打造的 24/7 AI 網站助理。只需 1 行程式碼即可嵌入任何網站，嚴格以您自己的頁面和 PDF 進行訓練，用於回答問題、收集潛在客戶、觸發 webhook，並透過 RBAC 管理工作區。 | 首次付款 **20% OFF** + **15 天免費試用**（今天 $0），使用折扣碼 **BLACKFRIDAY**（結帳時自動套用，可與年繳方案 20% 折扣疊加）。月繳首次付款：Basic ~~$29~~ **$23.20**，Standard ~~$49~~ **$39.20**，Premium ~~$69~~ **$55.20**。11/23 – 12/1, 2026（23:00 UTC） |
 
 
 ⬆️ | [回到頂端](#目錄)
@@ -818,6 +820,7 @@
 | 📈 | [BaroqTech](https://baroqtech.com/black-friday) | 交易台，會在扣除點差與成本後檢視您運行的每個 MT5 系統，支援任何券商，最多 10 個 MT5 帳戶，另有針對黃金與外匯的 AI 代理，僅限模擬。僅供教育用途，非投資建議；交易涉及風險。 | **Black 方案第一年 €599**，原價 €1,249（每天 €1.64，第一年一次收費）。7 天免費 · 14 天退款。無需折扣碼。**至 11/30, 2026, 23:59 蘇黎世時間**。續約為每天 €3.42（€1,249/年）。 |
 | 📑 | [StockPortfolio.pro](https://www.stockportfolio.pro/pricing?utm_source=github&utm_medium=referral&utm_campaign=awesome_bf_2026) | 涵蓋 5,500+ 檔美國股票以及 ETF 與共同基金的 SEC 申報文件研究：最長 19 年的申報財務資料、篩選器、附有來源引用的 AI 解答，以及適用於 Claude 和 ChatGPT 的唯讀連接器。 | 首次付款 **25% OFF**，無需折扣碼：月繳 ~~$79.99~~ **$59.99**（第一個月），年繳 ~~$649.99~~ **$487.49**（第一年）。續訂時恢復原價；首次付款可於 7 天內全額退款。**2026 年 11/23 – 11/30（美東時間晚上 11:59）** |
 | 🎲 | [Game of Options](https://gameofoptions.com/pricing?locale=en&utm_source=github&utm_medium=deals&utm_campaign=blackfriday_2711) | 邊玩邊學選擇權交易：簡短課程搭配損益圖表，每堂課有 6 個遊戲，還有附範例帳戶的練習模擬器（不使用真錢）以及 AI 導師，支援 7 種語言。第 1 課免費，無需註冊。 | Premium 年訂閱 **$49/年，原價 $99**，無需折扣碼，且只要持續訂閱，每年都維持 $49。**2026/11/27 – 11/30** |
+| 🔔 | [Drops Bot](https://dropstab.com/products/drops-bot/subscription) | 提供加密貨幣價格、代幣解鎖和錢包提醒的 Telegram 機器人，並具備 Polymarket 巨鯨追蹤和 Solana 交易功能。 | 年繳方案比一般年繳價格 **28% OFF**（Advanced $289 → $209/年），自動套用。12/3, 2026 結束。 |
 
 
 ⬆️ | [回到頂端](#目錄)
@@ -880,6 +883,7 @@
 | 🔐 | [SecretShot](https://secretshot.zorrinapps.com/#black-friday) | iPhone 上的私密照片與影片保險箱，具備計算機偽裝和 PIN 鎖。 | **Pro Lifetime：~~$29.99~~ $14.99 USD**，使用 App Store 兌換碼 **BFCM26**，至 12/1, 2026（太平洋時間），兌換額度用完為止。美國 App Store 定價。 |
 | 🧹 | [Filerev](https://filerev.com/pricing/?utm_source=github&utm_medium=referral&utm_campaign=cyber30) | 清理 Google 雲端硬碟：找出重複、大型和過舊的檔案並批次刪除，還有儲存空間分析工具，顯示哪些資料夾佔用最多空間。提供免費方案。 | 任何方案的第一個計費週期 **30% OFF**，使用折扣碼 **CYBER30**，**2026/11/28 – 12/4**。年繳：Basic ~~$48~~ **$33.60**，Standard ~~$96~~ **$67.20**，Premium ~~$144~~ **$100.80**（第一年）。月繳：~~$10/$20/$30~~ **$7/$14/$21**（第一個月）。 |
 | 🎚️ | [Sound Contour](https://novafieldstudio.com/soundcontour/) | 適用於 Mac 的系統級等化器，無需安裝音訊驅動程式：低音與高音、10 頻段圖形等化器與參數等化器、42 組預設、每副耳機及每個應用程式各自的預設（可同時用於兩個應用程式）。附 iPhone 和 iPad 遙控功能。macOS 14.4+。 | 一次性 Pro 解鎖 **20% OFF**：在 Mac App Store 為 ~~$9.99~~ **$7.99** USD，無需折扣碼（各地區價格可能不同）。7 天免費試用，無需信用卡。**2026/11/27 – 11/30** |
+| 📸 | [SnapTrellis](https://snaptrellis.com/) | 將多張 Mac 螢幕截圖合成一張清晰的圖片：依序排列、加入編號步驟、標籤和箭頭，然後複製或分享成果。原生 Mac 應用程式，macOS 14+。無需訂閱。 | Mac App Store 一次性解鎖 **50% OFF**，無需折扣碼：~~$19.99~~ **$9.99 USD**，**11/27 – 12/1, 2026**。免費下載；前五次合併免費。 |
 
 ⬆️ | [回到頂端](#目錄)
 
