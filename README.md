@@ -1,7 +1,7 @@
 > [!NOTE]
 > - 本清單為 [trungdq88/Awesome-Black-Friday-Cyber-Monday](https://github.com/trungdq88/Awesome-Black-Friday-Cyber-Monday) 的中文翻譯，僅供輔助閱讀。
 > - 翻譯由 Claude Sonnet 5.5（`claude-sonnet-5-5`）自動產生，建議搭配原版查看，如有歧異以原版為準。
-> - 中文版最後更新：2026-11-29 04:48（UTC+8）
+> - 中文版最後更新：2026-11-29 09:55（UTC+8）
 
 <!-- translation-body -->
 
@@ -588,6 +588,7 @@
 | 💬 | [ChatbotGen](https://www.chatbotgen.com/pricing?utm_source=awesome-bfcm&utm_medium=github&utm_campaign=bf2026) | 為小型企業打造的 AI 代理，根據你自己的內容在 WhatsApp、Instagram、Messenger、Telegram 和你的網站上回覆客戶、收集潛在客戶，並在需要真人回覆時將對話轉交給你的團隊。 | 任何方案前 3 個月享 **50% OFF**（Starter ~~$29~~ $14.50/月），折扣碼 **BF50** 結帳時自動套用，至 11/30, 2026 |
 | 🛠️ | [Refinar](https://refinar.ai/en/pricing?utm_source=awesome-bfcm&utm_campaign=bf2026) | 用白話描述就能建立或修改網頁應用程式。只需一句話即可開始新的應用程式，內含登入、頁面和資料庫，或連接你在 GitHub 上現有的應用程式。每次修改在發布前都會顯示即時預覽，程式碼會保留在真正的 GitHub 專案中，你可以帶著走。開始時提供免費點數，無需信用卡。 | 月繳方案 **50% OFF for 12 months**，無需折扣碼（結帳時套用）：~~$25~~ **$12.50**/月、~~$50~~ **$25**/月、~~$95~~ **$47.50**/月。限新客戶，至 12/2, 2026 |
 | 🎤 | [VoiceLeap](https://voiceleap.ai) | 適用於 Mac 的近即時語音對語音翻譯應用程式。通話、影片或節目的內容，稍後就會以您的語言說出來，需要時還可顯示即時字幕。 | 標準年訂閱（~~$29~~ $21.75/年）與標準終身版（~~$49~~ $36.75 一次性）**25% OFF**，使用折扣碼 **HOLIDAY_26**，至 2027/1/3。7 天免費試用，無需信用卡。Apple Silicon，macOS 26.2+。 |
+| 🔌 | [OpenLLM](https://openllm.sh/pricing) | 只需連結一次您的 AI 訂閱、本機模型和 API 金鑰，即可在任何機器上的任何應用程式中使用。支援 macOS、Linux 和網頁。 | OpenLLM Pro 前 2 個月 **50% OFF**，無需折扣碼：~~$30~~ $15/月。適用於新帳號和免費帳號，11/27 – 12/4, 2026（23:59 UTC） |
 
 
 ⬆️ | [回到頂端](#目錄)
@@ -621,6 +622,7 @@
 | 🌐 | [Pagecloud](https://www.pagecloud.com/black-friday?utm_source=awesome-bfcm&utm_medium=github&utm_campaign=black-friday-2026) | 為小型企業打造的 AI 網站建置工具。用一句話描述你的事業，Pagecloud AI 就會建立你的網站，隨時可編輯並發布。每個方案都包含自訂網域和一年的 Google Workspace。 | 任何年繳方案第一年享 **40% OFF**，使用折扣碼 **BLACKFRIDAY40**：Launch ~~$268~~ **$160.80**，Grow ~~$432~~ **$259.20**，Optimize ~~$828~~ **$496.80**。結帳時請選擇年繳。至 2026 年 11/30 太平洋時間晚上 11:59。 |
 | 🖐️ | [Control](https://cntrl.site/black-friday-2026?utm_source=awesome-bf-tonydinh&utm_medium=deal-list&utm_campaign=bf2026) | 為設計師打造的自由繪製式網站建置工具：像在設計工具中一樣，在開放畫布上排版頁面，加入現成元件（滑桿、圖庫、燈箱、表單），並發布到你自己的網域。 | 年繳方案第一年享 **30% OFF**：Pro ~~$228~~ $156，Studio ~~$468~~ $324。折扣碼 **PRBF30**（Pro）或 **STBF30**（Studio）。2026 年 11/26 – 12/1。續約時以原價計費。 |
 | 📷 | [SILVER: Black & White Camera](https://apps.apple.com/app/id6813106996?pt=128535281&ct=bf26-awesome-bfcm) | 適用於 iPhone 與 iPad 的黑白底片相機，內含六款免費底片與私人照片日誌。無需帳號，無廣告，無需訂閱。 | SILVER Pro（一次性購買）享 **40% OFF**：~~$4.99~~ **$2.99** USD，至 2026 年 12 月 1 日止。為美國 App Store 價格；各地區價格不同。無需折扣碼。 |
+| 🏠 | [AI Architectures](https://ai-architectures.com/pricing?utm_source=awesome-bfcm&utm_medium=listing&utm_campaign=bf2026) | 在瀏覽器中即可製作 AI 平面圖、CAD 圖面（DXF、DWG、PDF）、草圖轉算圖以及虛擬家具佈置。描述一棟房子，就能取得附有尺寸的平面圖，並可透過對話修改。 | Starter 年繳方案 **35% OFF**：~~$228~~ **$149**／年（每月 5,000 點數），無需折扣碼，價格顯示於定價頁面（11/24 – 12/1） |
 
  ⬆️ | [回到頂端](#目錄)
 
