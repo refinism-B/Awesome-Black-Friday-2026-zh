@@ -1,7 +1,7 @@
 > [!NOTE]
 > - 本清單為 [trungdq88/Awesome-Black-Friday-Cyber-Monday](https://github.com/trungdq88/Awesome-Black-Friday-Cyber-Monday) 的中文翻譯，僅供輔助閱讀。
 > - 翻譯由 Claude Sonnet 5.5（`claude-sonnet-5-5`）自動產生，建議搭配原版查看，如有歧異以原版為準。
-> - 中文版最後更新：2026-11-30 02:50（UTC+8）
+> - 中文版最後更新：2026-11-30 09:11（UTC+8）
 
 <!-- translation-body -->
 
@@ -976,6 +976,6 @@
 | 🕰️ | [Clock Widget+](https://apps.apple.com/us/app/clock-widget/id6664064747) · [Android](https://play.google.com/store/apps/details?id=com.progressiostudio.clockwidgetplus) | 適用於 iPhone 與 iPad 主畫面及鎖定畫面的時鐘小工具：40 多種錶面，從復古到極簡風格，另有錶面編輯器、世界時間與全螢幕桌面時鐘。也支援 Android。 | App Store 與 Google Play 上的**終身版 50% OFF**（一次性購買），**2026 年 11/27–30**。美國定價：**$19.99 → $9.99 USD**；各地區價格不同。自動套用，無需折扣碼。 |
 | 🎬 | [Teleprompter AI](https://teleprompter.so/promos/BLACKFRIDAY26) | 適用於 iPhone、iPad 和 Mac 的提詞機，在您用相機錄影時捲動講稿、跟隨您的聲音，並為影片加上字幕。 | **Pro 年繳方案第一年 35% OFF**，使用折扣碼 **BLACKFRIDAY26**，**2026 年 11/27 – 12/1**。美國定價：**$59.99 → $38.99 USD**；各地區價格不同。連結會開啟附有 App Store 兌換按鈕的優惠頁面。 |
 | 📖 | [Simply Fluent](https://www.simplyfluent.com/offer/BLACKFRIDAY30/) | 適用於 iOS 和 Android 的語言學習者閱讀應用程式。點選單字即可在頁面上看到翻譯，儲存的單字也會在之後的書籍中陪伴您。 | Premium 第一年 **30% OFF**（~~€59.99~~ **€41.99**），之後為 €59.99/年。折扣碼 **BLACKFRIDAY30**。至 2026 年 11/30。 |
-| 🌙 | [Shymea: Birth Chart Astrology](https://www.shymea.com/pricing/) | 適用於 iPhone 與 Android 的西洋占星應用程式。根據 NASA JPL 的 DE442 星曆表計算你精確的出生星盤，並提供合盤（synastry）、卜卦（horary）、涵蓋 390 個城市的占星地圖（astrocartography），以及能解讀你完整星盤的 AI 占星師。免費下載；你的出生星盤永久免費。[App Store](https://apps.apple.com/app/id6767671795) · [Google Play](https://play.google.com/store/apps/details?id=com.shymea.app) | Premium 年繳方案**第一年 33% OFF**：第一年 ~~$89.99~~ **$59.99**，之後每年 $89.99。適用於 iPhone 新訂閱者，在 App Store 自動套用，無需折扣碼。**至 2026 年 12/2。**美國定價；各地區價格可能不同。 |
+| 🌙 | [Shymea: Birth Chart Astrology](https://www.shymea.com/pricing/) | 適用於 iPhone 和 Android 的西洋占星應用程式。根據 NASA JPL 的 DE442 星曆表計算您精確的出生星盤，並提供合盤（synastry）、時辰占星（horary）、涵蓋 390 座城市的占星地圖（astrocartography），以及能解讀您完整星盤的 AI 占星師。可免費下載；您的出生星盤永久免費。[App Store](https://apps.apple.com/app/id6767671795) · [Google Play](https://play.google.com/store/apps/details?id=com.shymea.app) | Premium 年訂方案**首年 33% OFF**：~~$89.99~~ **$59.99** 首年（iPhone），Android 為 **$60.29**，之後每年 $89.99。適用於新訂閱者，於 App Store 和 Google Play 自動套用，無需折扣碼。**活動至 2026 年 12/2。** 為美國定價；各地區價格可能不同。 |
 
 ⬆️ | [回到頂端](#目錄)
