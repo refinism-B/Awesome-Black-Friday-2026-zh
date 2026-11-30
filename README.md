@@ -1,7 +1,7 @@
 > [!NOTE]
 > - 本清單為 [trungdq88/Awesome-Black-Friday-Cyber-Monday](https://github.com/trungdq88/Awesome-Black-Friday-Cyber-Monday) 的中文翻譯，僅供輔助閱讀。
 > - 翻譯由 Claude Sonnet 5.5（`claude-sonnet-5-5`）自動產生，建議搭配原版查看，如有歧異以原版為準。
-> - 中文版最後更新：2026-11-30 09:11（UTC+8）
+> - 中文版最後更新：2026-12-01 07:35（UTC+8）
 
 <!-- translation-body -->
 
@@ -827,6 +827,7 @@
 | 📑 | [StockPortfolio.pro](https://www.stockportfolio.pro/pricing?utm_source=github&utm_medium=referral&utm_campaign=awesome_bf_2026) | 涵蓋 5,500+ 檔美國股票以及 ETF 與共同基金的 SEC 申報文件研究：最長 19 年的申報財務資料、篩選器、附有來源引用的 AI 解答，以及適用於 Claude 和 ChatGPT 的唯讀連接器。 | 首次付款 **25% OFF**，無需折扣碼：月繳 ~~$79.99~~ **$59.99**（第一個月），年繳 ~~$649.99~~ **$487.49**（第一年）。續訂時恢復原價；首次付款可於 7 天內全額退款。**2026 年 11/23 – 11/30（美東時間晚上 11:59）** |
 | 🎲 | [Game of Options](https://gameofoptions.com/pricing?locale=en&utm_source=github&utm_medium=deals&utm_campaign=blackfriday_2711) | 邊玩邊學選擇權交易：簡短課程搭配損益圖表，每堂課有 6 個遊戲，還有附範例帳戶的練習模擬器（不使用真錢）以及 AI 導師，支援 7 種語言。第 1 課免費，無需註冊。 | Premium 年訂閱 **$49/年，原價 $99**，無需折扣碼，且只要持續訂閱，每年都維持 $49。**2026/11/27 – 11/30** |
 | 🔔 | [Drops Bot](https://dropstab.com/products/drops-bot/subscription) | 提供加密貨幣價格、代幣解鎖和錢包提醒的 Telegram 機器人，並具備 Polymarket 巨鯨追蹤和 Solana 交易功能。 | 年繳方案比一般年繳價格 **28% OFF**（Advanced $289 → $209/年），自動套用。12/3, 2026 結束。 |
+| 🧾 | [NexaPilot](https://nexapilot.xyz/pricing?utm_source=github&utm_medium=referral&utm_campaign=awesome_bf_2026) | 應收帳款與自動付款提醒 SaaS，支援 Xero 與 QuickBooks Online 應收帳款即時同步、AI 付款承諾追蹤、客戶付款入口網站，以及多管道跟進（Email、WhatsApp、SMS）。 | 所有月繳與年繳方案使用折扣碼 **CYBER40** 享 **40% OFF**（Starter ~~$19~~ **$11.40/mo** 或 ~~$190~~ **$114/yr**，Growth ~~$49~~ **$29.40/mo**，Business ~~$99~~ **$59.40/mo**）。14 天免費試用，無需信用卡。**11/29 – 12/7, 2026** |
 
 
 ⬆️ | [回到頂端](#目錄)
