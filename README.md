@@ -1,7 +1,7 @@
 > [!NOTE]
 > - 本清單為 [trungdq88/Awesome-Black-Friday-Cyber-Monday](https://github.com/trungdq88/Awesome-Black-Friday-Cyber-Monday) 的中文翻譯，僅供輔助閱讀。
 > - 翻譯由 Claude Sonnet 5.5（`claude-sonnet-5-5`）自動產生，建議搭配原版查看，如有歧異以原版為準。
-> - 中文版最後更新：2026-12-04 00:00（UTC+8）
+> - 中文版最後更新：2026-12-04 16:59（UTC+8）
 
 <!-- translation-body -->
 
@@ -190,7 +190,7 @@
 | 🔍 | [ProWebLook](https://proweblook.com/black-friday?utm_source=awesome-bfcm&utm_medium=deal-list&utm_campaign=bf2026) | 開發者驗證與情報 API 套件：WhatsApp 號碼檢查器、電話驗證器、電子郵件驗證器、來電顯示、62 個清單的 DNSBL 黑名單檢查器、10 毫秒以內的邊緣 IP 地理定位、社群爬蟲（Reddit/X/LinkedIn），以及遠端 MCP 伺服器（19 種工具）。一次性點數永不過期。 | 所有一次性點數包與訂閱方案使用折扣碼 **BFCM2026** 享 **30% OFF**（WhatsApp 500 ~~$9.99~~ **$6.99**，電子郵件 10K ~~$29~~ **$20.30**，電話 10K ~~$15~~ **$10.50**，無限邊緣 GeoIP ~~$4.99~~ **$3.49**/月）。11/29 – 12/16，2026 |
 | 🌐 | [Wasmer Pro](https://wasmer.io/black-friday-2026) | 適用於網站、API 與網頁應用程式的雲端主機服務，支援 GitHub 部署、自訂網域、SSH 與 SFTP。 | 使用折扣碼 **BLACKFRIDAY26** 享 **12 個月 50% OFF**：年繳第一年 ~~$100~~ **$50**，之後每年 $100；月繳 ~~$10~~ **$5**/月，持續 12 個月，之後每月 $10。僅限首次購買的客戶；僅適用於 Pro 基本訂閱，計量用量另計。請於 **2026 年 11/30 太平洋時間晚上 11:59** 前兌換。 |
 | 📊 | [DropsTab API](https://dropstab.com/products/commercial-api) | 加密貨幣市場資料 API，除價格外，還提供代幣解鎖、歸屬時程、募資輪次與投資人投資組合。 | 年繳方案比一般年繳價格享 **28% OFF**（Basic $192 → $137/年），結帳時自動套用。優惠至 2026/12/7 結束。 |
-| 📝 | [TranscriptYT](https://transcript-yt.com/pricing) | 為使用者、應用程式和 AI 代理提供的 YouTube 逐字稿工具：包含免費逐字稿工具、可整個頻道與播放清單批次下載的下載器、逐字稿 API，以及適用於 Claude、ChatGPT 和 Cursor 的 MCP 伺服器。支援 150+ 種語言，並提供 AI 轉錄功能，適用於沒有字幕的影片。 | 所有方案（前 3 個月）及所有一次性點數包使用折扣碼 **BF2026** 享 **20% OFF**：Starter ~~$9~~ **$7.20**/月（6,000 份逐字稿）、10,000 點數包 ~~$19~~ **$15.20**、25,000 點數包 ~~$45~~ **$36**。至 2027 年 1 月 5 日止 |
+| 📝 | [TranscriptYT](https://transcript-yt.com/pricing) | 為使用者、應用程式和 AI 代理提供的 YouTube 逐字稿服務：免費逐字稿工具、可整個頻道與播放清單批次下載的下載器、逐字稿 API，以及適用於 Claude、ChatGPT 和 Cursor 的 MCP 伺服器。支援 150+ 種語言，並為沒有字幕的影片提供 AI 轉錄。 | 所有方案（前 3 個月）以及所有一次性點數包使用折扣碼 **BF2026** 享 **20% OFF**：Starter ~~$9~~ **$7.20**/月（4,000 份逐字稿）、5,000 點數包 ~~$19~~ **$15.20**、20,000 點數包 ~~$45~~ **$36**。優惠至 2027 年 1 月 5 日 |
 
 
 ⬆️ | [回到頂端](#目錄)
@@ -598,6 +598,7 @@
 | 🔌 | [OpenLLM](https://openllm.sh/pricing) | 只需連結一次您的 AI 訂閱、本機模型和 API 金鑰，即可在任何機器上的任何應用程式中使用。支援 macOS、Linux 和網頁。 | OpenLLM Pro 前 2 個月 **50% OFF**，無需折扣碼：~~$30~~ $15/月。適用於新帳號和免費帳號，11/27 – 12/4, 2026（23:59 UTC） |
 | 💬 | [Raymera Chat](https://raymera.com/business-website-chatbot/?utm_source=awesome-bfcm&utm_medium=github&utm_campaign=bf2026) | 為中小企業和網站代理商打造的 24/7 AI 網站助理。只需 1 行程式碼即可嵌入任何網站，嚴格以您自己的頁面和 PDF 進行訓練，用於回答問題、收集潛在客戶、觸發 webhook，並透過 RBAC 管理工作區。 | 首次付款 **20% OFF** + **15 天免費試用**（今天 $0），使用折扣碼 **BLACKFRIDAY**（結帳時自動套用，可與年繳方案 20% 折扣疊加）。月繳首次付款：Basic ~~$29~~ **$23.20**，Standard ~~$49~~ **$39.20**，Premium ~~$69~~ **$55.20**。11/23 – 12/1, 2026（23:00 UTC） |
 | 🎨 | [Draw3D](https://draw3d.online/pricing) | 網頁版 AI 2D 與 3D 工作室：在空白畫布上放置帶有標籤的空間區域方框、上傳粗略草圖，或匯入 3D 白模，即可渲染出擬真的視覺效果與電影級影片，並精確控制位置。 | 所有方案使用折扣碼 **CYBER30** 享 **30% OFF**（結帳時自動套用）。月繳：Starter ~~$9~~ **$6.30/月**，Basic ~~$15~~ **$10.50/月**，Pro ~~$39~~ **$27.30/月**（也適用於年繳方案）。至 2026 年 12/1 |
+| 🛠️ | [Taskade Genesis](https://www.taskade.com/pricing) | 用白話描述您想要的 CRM、客戶入口網站或預約頁面，Taskade 就會為您建置並代管該應用程式。 | 新訂閱者結帳時使用折扣碼 **CYBER**，首次付款享 **30% OFF**。年繳的 Starter、Pro、Business 和 Max 方案皆適用（例如 Pro 第一年 ~~$120~~ **$84**）。$70 的最低消費門檻也允許月繳 Max；月繳的 Starter、Pro 和 Business、Enterprise 以及一次性授權不適用。限使用 500 次。截止於 2026 年 12 月 31 日太平洋時間晚上 11:59。 |
 
 
 ⬆️ | [回到頂端](#目錄)
